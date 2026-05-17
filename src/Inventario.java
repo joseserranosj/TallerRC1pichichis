@@ -8,16 +8,12 @@ public class Inventario {
     private List<Producto> productos = new ArrayList<>();
     private double presupuestoDisponible;
 
-    // Presupuesto maximo con el que inicia el inventario.
-    // Al agregar productos ese valor se va descontando del presupuesto disponible.
-    // Si el costo total de un producto nuevo supera lo que queda, no se puede agregar.
+   
     private static double PRESUPUESTO_MAXIMO = 10000.0;
 
     private Scanner sc;
 
-    // DateTimeFormatter le dice al programa en que formato leer e imprimir las fechas.
-    // Con "dd/MM/yyyy" significa: dia/mes/anio  (ejemplo: 25/12/2025).
-    // Sin esto Java no sabria interpretar "25/12/2025" como una fecha valida.
+    
     private DateTimeFormatter dateFormatter;
 
     public Inventario() {
@@ -74,8 +70,7 @@ public class Inventario {
         return opc;
     }
 
-    // Muestra la lista de productos numerada desde 1 y la opcion 0 para cancelar.
-    // Retorna el producto elegido, o null si el usuario cancela con 0.
+
     private Producto seleccionarProducto() {
         if (productos.size() == 0) {
             System.out.println("No hay productos registrados en el inventario.");
